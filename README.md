@@ -1,126 +1,86 @@
-<!-- <p align="center">
-  <img src="./Hero.png" alt="Mehedi Hasan | Frontend Engineer Banner" width="100%" />
-</p>  -->
+# Hi, I’m Mehedi Hasan <img src="./gifs/Hi.gif" alt="Hi animation" width="36"/>
 
-# Hi, I’m Mehedi Hasan <img src="./gifs/Hi.gif" alt="Hi animation" width="40"/>
+**Full-Stack Engineer (TypeScript · React · Next.js · Node.js)**  
+📍 Based in Bangladesh · **Industry experience** · Open to **Frontend & Full-Stack** roles  
+🌐 **Portfolio:** [mehedi-hasan.me](https://www.mehedi-hasan.me) · 📩 **Email:** [hello@mehedi-hasan.me](mailto:hello@mehedi-hasan.me)
 
-📍 **Bangladesh** | ⚛️ **Full Stack Developer** | 🚀 **MERN & Next.js Developer**
-
-
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/-Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![GSAP](https://img.shields.io/badge/-GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/-Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![REST API](https://img.shields.io/badge/-REST_API-005571?style=flat-square)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Axios](https://img.shields.io/badge/-Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-
-
-
-
-> I build **scalable, user-centric web applications**.  
-> Specialized in **React & Next.js** for frontend, with strong **backend experience** in APIs, authentication, and databases.  
-> Open to **full-time frontend & full-stack opportunities**.
+I build scalable, user-centric web applications with a strong focus on **React and Next.js** on the frontend, backed by reliable **REST APIs, authentication, and databases**.
 
 ---
 
-## 🌟 Projects
+## 🛠️ Core Tech Stack
 
-- **[💳 Kashly](https://kashly.mehedi-hasan.me)** | [GitHub](https://github.com/themehedihq/kashly) – Next.js & TypeScript personal finance dashboard.
-- **[🍽️ Foodly](https://foodly.mehedi-hasan.me)** | [GitHub](https://github.com/themehedihq/foodly) – Real-time food management with Firebase auth & sync.  
-- **[🎙️ AyVoice](https://ayvoice.com/)** – Real-world voice/sms platform.
-
-
-
-> More projects available on my [portfolio](https://www.mehedi-hasan.me) and GitHub.
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | TypeScript, React, Next.js (App Router), Astro, Redux, Tailwind CSS, Framer Motion, GSAP, Three.js |
+| **Backend & Data** | Node.js, Express.js, Hono, PostgreSQL, MongoDB, Mongoose, Firebase, REST APIs, JWT |
+| **Tooling & Cloud** | AWS, Vercel, Netlify, Git, GitHub, Postman, Figma |
 
 ---
 
-## 📄 Resume
+## 💼 Experience
+
+### Software Engineer – Level 1 · [NexVibe](https://www.nexvibe.tech/)
+*January 2026 – October 2026*
+
+- Built end-to-end features, API integrations, and production deliverables using **Astro**, **Hono**, and modern full-stack tooling across projects including **AYVoice** (bulk call, SMS, and email management), **Meghpeon**, and **XGari**.
+- **Tech:** `React` · `Next.js` · `TypeScript` · `PostgreSQL` · `Node.js` · `Astro` · `Hono`
+
+### Full Stack Developer Intern · [Apexiums Technologies](https://www.apexiumstechnologies.com/)
+*October 2025 – December 2025*
+
+- Contributed to a **School Management SaaS** and live client projects, taking features from concept to production using **React** and **RESTful APIs**.
+- **Tech:** `React` · `Node.js` · `Express` · `PostgreSQL` · `AWS`
+
+---
+
+## 🌍 Production Projects
+
+- **[Meghpeon](https://meghpeon.shop/)** — Production e-commerce web application.
+- **[AyVoice](https://ayvoice.com/)** — Production voice and SMS platform.
+- **[NexVibe](https://nexvibe.tech/)** — Production agency portfolio website.
+
+## 🌟 Open Source Projects
+
+- **[Kashly](https://kashly.mehedi-hasan.me)** ([GitHub](https://github.com/themehedihq/kashly)) — Personal finance dashboard built with **Next.js** and **TypeScript**.
+- **[Treely](https://treely.mehedi-hasan.me)** ([GitHub](https://github.com/themehedihq/treely)) — Plant care tracker for routines, reminders, and notes built with the **MERN** stack.
+- **[Foodly](https://foodly.mehedi-hasan.me)** ([GitHub](https://github.com/themehedihq/foodly)) — Real-time food management app with **Firebase** authentication and live data sync.
+
+> 🌐 For detailed case studies, project breakdowns, and full work history, visit **[mehedi-hasan.me](https://www.mehedi-hasan.me)** or browse [GitHub](https://github.com/themehedihq).
+
+---
+
+## ⚙️ Engineering Focus
+
+- Building **responsive, accessible frontend interfaces** with React, Next.js (App Router), and TypeScript
+- Architecting **reusable, maintainable component systems**
+- Designing and integrating **RESTful APIs and authentication flows**
+- Managing **PostgreSQL, MongoDB, and Firebase** data models and real-time sync
+- Optimizing **performance, SEO, and overall UX**
+
+---
+
+## 🌐 Portfolio, CV & Contact
 
 <p>
+  <a href="https://www.mehedi-hasan.me" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-mehedi--hasan.me-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio mehedi-hasan.me" />
+  </a>
   <a href="https://www.mehedi-hasan.me/Resume_of_Mehedi_Hasan.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/View%20My%20Resume-FF6B6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+    <img src="https://img.shields.io/badge/View%20My%20CV-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View My CV" />
+  </a>
+  <a href="mailto:hello@mehedi-hasan.me">
+    <img src="https://img.shields.io/badge/Email-hello%40mehedi--hasan.me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email hello@mehedi-hasan.me" />
   </a>
 </p>
 
-> Download and review my professional resume to see my experience, skills, and accomplishments.  
-> **Let's connect and explore opportunities together.**
+> 🌐 **Explore more details & case studies:** [mehedi-hasan.me](https://www.mehedi-hasan.me)  
+> 📩 **Direct Email:** [hello@mehedi-hasan.me](mailto:hello@mehedi-hasan.me)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/themehedihq)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/themehedihq)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/themehedihq)
 
 ---
 
----
-## 📊 GitHub Activity
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/themehedihq?bg_color=000000&color=FFFFFF&line=469600&point=FFFFFF)
-
-
-
-<!-- <p align="start"> -->
- <!-- <img src="https://ghinsights.vercel.app/api/insight?username=themehedihq&theme=github_dark&graph=false&languages=false&streak=true&stats=false&header=false&summary=false&profile=false" alt="GitHub Insights" /> -->
-  <!-- <img src="https://ghinsights.vercel.app/api/insight?username=themehedihq&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=false" alt="GitHub Insights" /> -->
-
-<!-- </p> -->
-
----
-
-## 💼 What I Do
-
-- Build **modern, responsive frontend interfaces** with React & Next.js (App Router)  
-- Architect **reusable, scalable component systems**  
-- Design and integrate **RESTful APIs & authentication flows**  
-- Manage **MongoDB & Firebase databases**  
-- Optimize **performance, accessibility, SEO, and UX**  
-- Write **clean, maintainable, type-safe code** with TypeScript  
-
-
-
-
----
-
-## 🌐 Portfolio 
-
-- **Portfolio:** [www.mehedi-hasan.me](https://www.mehedi-hasan.me)  
-
-
----
-
-
-
-
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/themehedihq)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://www.mehedi-hasan.me)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@mehedi-hasan.me)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/themehedihq)
-[![X](https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/themehedihq)
-
-
----
-
-### 🧩 Philosophy
-
-> “Build clean, scalable frontend architectures backed by solid APIs. Deliver software that solves real problems, not just features.”
-
----
-
-
+> *“Build clean, scalable frontend architectures backed by solid APIs. Deliver software that solves real problems, not just features.”*
