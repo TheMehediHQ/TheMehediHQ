@@ -39,6 +39,7 @@ I build scalable, user-centric web applications with a strong focus on **React a
 - **[Meghpeon](https://meghpeon.shop/)** — Production e-commerce web application.
 - **[AyVoice](https://ayvoice.com/)** — Production voice and SMS platform.
 - **[NexVibe](https://nexvibe.tech/)** — Production agency portfolio website.
+- **[XGari](https://xgari.com/)** — Production car marketplace platform.
 
 ## 🌟 Open Source Projects
 
