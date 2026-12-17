@@ -26,7 +26,7 @@ I build scalable, user-centric web applications with a strong focus on **React a
 - Built end-to-end features, API integrations, and production deliverables using **Astro**, **Hono**, and modern full-stack tooling across projects including **AYVoice** (bulk call, SMS, and email management), **Meghpeon**, and **XGari**.
 - **Tech:** `React` · `Next.js` · `TypeScript` · `PostgreSQL` · `Node.js` · `Astro` · `Hono`
 
-### Full-Stack Software Engineer Intern · [Apexiums Technologies](https://www.apexiumstechnologies.com/)
+### Full-Stack Web Development Intern · [Apexiums Technologies](https://www.apexiumstechnologies.com/)
 *October 2025 – December 2025*
 
 - Contributed to a **School Management SaaS** and live client projects, taking features from concept to production using **React** and **RESTful APIs**.
