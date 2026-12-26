@@ -21,7 +21,7 @@ I build scalable, user-centric web applications with a strong focus on **React a
 ## 💼 Experience
 
 ### Software Engineer – Level 1 · [NexVibe](https://www.nexvibe.tech/)
-*January 2026 – October 2026*
+*January 2026 – Present*
 
 - Built end-to-end features, API integrations, and production deliverables using **Astro**, **Hono**, and modern full-stack tooling across projects including **AYVoice** (bulk call, SMS, and email management), **Meghpeon**, and **XGari**.
 - **Tech:** `React` · `Next.js` · `TypeScript` · `PostgreSQL` · `Node.js` · `Astro` · `Hono`
