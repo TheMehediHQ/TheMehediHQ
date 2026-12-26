@@ -1,6 +1,6 @@
 # Hi, I’m Mehedi Hasan <img src="./gifs/Hi.gif" alt="Hi animation" width="36"/>
 
-**Full-Stack Engineer (TypeScript · React · Next.js · Node.js)**  
+**Full-Stack (MERN/Next.js) & Forward Deployed Engineer (TypeScript · React · Next.js · Node.js)**  
 📍 Based in Bangladesh · **Industry experience** · Open to **Frontend & Full-Stack** roles  
 🌐 **Portfolio:** [mehedi-hasan.me](https://www.mehedi-hasan.me) · 📩 **Email:** [hello@mehedi-hasan.me](mailto:hello@mehedi-hasan.me)
 
@@ -13,7 +13,7 @@ I build scalable, user-centric web applications with a strong focus on **React a
 | Area | Technologies |
 | :--- | :--- |
 | **Frontend** | TypeScript, React, Next.js (App Router), Astro, Redux, Tailwind CSS, Framer Motion, GSAP, Three.js |
-| **Backend & Data** | Node.js, Express.js, Hono, PostgreSQL, MongoDB, Mongoose, Firebase, REST APIs, JWT |
+| **Backend & Data** | Node.js, Express.js, NestJS, Hono, PostgreSQL, MongoDB, Mongoose, Firebase, REST APIs, JWT |
 | **Tooling & Cloud** | AWS, Vercel, Netlify, Git, GitHub, Postman, Figma |
 
 ---
